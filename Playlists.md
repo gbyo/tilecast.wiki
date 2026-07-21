@@ -25,10 +25,10 @@ Every content change increments the playlist revision. Screens receive a new man
 
 ### Fit
 
-| Mode | Result |
-|---|---|
-| Contain | Show the entire item; unused space may remain |
-| Cover | Fill the screen; edges may be cropped |
+| Mode    | Result                                          |
+| ------- | ----------------------------------------------- |
+| Contain | Show the entire item; unused space may remain   |
+| Cover   | Fill the screen; edges may be cropped           |
 | Stretch | Fill the screen without preserving aspect ratio |
 
 ### Transition

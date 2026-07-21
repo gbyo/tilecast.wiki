@@ -49,7 +49,12 @@ There is one organization per Tilecast installation.
 
 ## 3. Install Tilecast Player
 
-Install the Tilecast APK on a Fire TV, Google TV, or Android TV device. See [[Install Tilecast Player]] for release and ADB methods.
+Install the player on either supported platform:
+
+- **Android TV device** (Fire TV, Google TV, Android TV): install the `tilecast-player.apk` via ADB.
+- **Linux computer** (x86_64): download and run `tilecast-player.AppImage`.
+
+See [[Install Tilecast Player]] for both platforms.
 
 Launch the player and select the Tilecast server. LAN discovery may not work across VLANs, guest networks, AP isolation, or Docker bridge networking. Manual server entry is always available.
 

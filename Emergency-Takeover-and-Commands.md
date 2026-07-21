@@ -56,15 +56,15 @@ Commands are stored by the server, expire, and survive temporary disconnection. 
 
 Supported commands:
 
-| Command | Effect |
-|---|---|
-| `sync_now` | Reconcile content manifest and player configuration |
-| `reload_playback` | Recreate the current playback session |
-| `identify_screen` | Show a temporary on-screen identifier |
-| `clear_media_cache` | Remove unprotected cached media |
-| `clear_website_data` | Clear Website Source browser data |
-| `disable_playback` | Stop ordinary playback while keeping management online |
-| `enable_playback` | Resume ordinary playback |
+| Command              | Effect                                                 |
+| -------------------- | ------------------------------------------------------ |
+| `sync_now`           | Reconcile content manifest and player configuration    |
+| `reload_playback`    | Recreate the current playback session                  |
+| `identify_screen`    | Show a temporary on-screen identifier                  |
+| `clear_media_cache`  | Remove unprotected cached media                        |
+| `clear_website_data` | Clear Website Source browser data                      |
+| `disable_playback`   | Stop ordinary playback while keeping management online |
+| `enable_playback`    | Resume ordinary playback                               |
 
 Tilecast does not accept arbitrary shell commands, executable names, URLs, or command payloads.
 

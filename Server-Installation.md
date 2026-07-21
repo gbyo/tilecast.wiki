@@ -6,17 +6,17 @@ The supported starting point is Docker Engine with Docker Compose v2.
 
 The default Compose stack contains:
 
-| Service | Purpose |
-|---|---|
-| `server` | Tilecast API, Studio, media workers, and player endpoints |
-| `postgres` | PostgreSQL 17 |
-| `cloudflared` | Optional Cloudflare Tunnel profile |
+| Service       | Purpose                                                   |
+| ------------- | --------------------------------------------------------- |
+| `server`      | Tilecast API, Studio, media workers, and player endpoints |
+| `postgres`    | PostgreSQL 17                                             |
+| `cloudflared` | Optional Cloudflare Tunnel profile                        |
 
 Persistent state is split between two Docker volumes:
 
-| Volume | Contents |
-|---|---|
-| `postgres_data` | Users, screens, playlists, schedules, settings, audit and operational state |
+| Volume          | Contents                                                                                      |
+| --------------- | --------------------------------------------------------------------------------------------- |
+| `postgres_data` | Users, screens, playlists, schedules, settings, audit and operational state                   |
 | `tilecast_data` | Uploaded media, generated variants, thumbnails, resumable uploads, and cached Player releases |
 
 Both volumes are required for a complete restore.

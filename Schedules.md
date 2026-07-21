@@ -64,11 +64,11 @@ Use priority to express a real operational hierarchy.
 
 Example:
 
-| Priority | Use |
-|---:|---|
-| 0 | Normal recurring programming |
-| 20 | Special event |
-| 50 | Time-sensitive announcement |
+| Priority | Use                          |
+| -------: | ---------------------------- |
+|        0 | Normal recurring programming |
+|       20 | Special event                |
+|       50 | Time-sensitive announcement  |
 
 Do not use extreme priority values as a substitute for emergency takeover. Emergencies are a separate operation with expiration, preparation state, and audit behavior.
 

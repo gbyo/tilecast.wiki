@@ -2,21 +2,21 @@
 
 Tilecast uses four local roles.
 
-| Action | Owner | Administrator | Editor | Viewer |
-|---|:---:|:---:|:---:|:---:|
-| View Studio and operational status | Yes | Yes | Yes | Yes |
-| Upload and edit content | Yes | Yes | Yes | No |
-| Create and edit playlists | Yes | Yes | Yes | No |
-| Approve, repair, disable, or revoke screens | Yes | Yes | No | No |
-| Manage screen groups | Yes | Yes | No | No |
-| Create and edit schedules | Yes | Yes | No | No |
-| Activate emergencies and send commands | Yes | Yes | No | No |
-| Edit organization and player settings | Yes | Yes | No | No |
-| Manage users | Yes | Yes | No | No |
-| Import or export organization configuration | Yes | No | No | No |
-| Sync or upload Player releases | Yes | No | No | No |
-| Deploy a verified Player release | Yes | Yes | No | No |
-| Change personal preferences | Yes | Yes | Yes | Yes |
+| Action                                      | Owner | Administrator | Editor | Viewer |
+| ------------------------------------------- | :---: | :-----------: | :----: | :----: |
+| View Studio and operational status          |  Yes  |      Yes      |  Yes   |  Yes   |
+| Upload and edit content                     |  Yes  |      Yes      |  Yes   |   No   |
+| Create and edit playlists                   |  Yes  |      Yes      |  Yes   |   No   |
+| Approve, repair, disable, or revoke screens |  Yes  |      Yes      |   No   |   No   |
+| Manage screen groups                        |  Yes  |      Yes      |   No   |   No   |
+| Create and edit schedules                   |  Yes  |      Yes      |   No   |   No   |
+| Activate emergencies and send commands      |  Yes  |      Yes      |   No   |   No   |
+| Edit organization and player settings       |  Yes  |      Yes      |   No   |   No   |
+| Manage users                                |  Yes  |      Yes      |   No   |   No   |
+| Import or export organization configuration |  Yes  |      No       |   No   |   No   |
+| Sync or upload Player releases              |  Yes  |      No       |   No   |   No   |
+| Deploy a verified Player release            |  Yes  |      Yes      |   No   |   No   |
+| Change personal preferences                 |  Yes  |      Yes      |  Yes   |  Yes   |
 
 ## Owner
 

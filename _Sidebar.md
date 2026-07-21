@@ -34,12 +34,3 @@
 
 - [[Support and Contributing]]
 - [[Technical Reference]]
-
-<!-- BEGIN TILECAST LINUX DOCS -->
-### Linux player
-
-- [Overview](Linux-Player)
-- [Installation](Installing-the-Linux-Player)
-- [Kiosk and autostart](Linux-Kiosk-and-Autostart)
-- [Troubleshooting](Linux-Player-Troubleshooting)
-<!-- END TILECAST LINUX DOCS -->

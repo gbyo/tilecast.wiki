@@ -31,9 +31,9 @@ They are intended for public or otherwise directly reachable pages.
 
 The allowed-host setting restricts top-level navigation. Tilecast does not intercept every subresource request and does not claim complete third-party domain blocking.
 
-## No silent APK installation
+## No silent APK installation on Android
 
-Player updates use Android's package installer.
+Android player updates use Android's package installer.
 
 Depending on device and provisioning, a person may need to:
 
@@ -42,6 +42,16 @@ Depending on device and provisioning, a person may need to:
 - return to Tilecast
 
 Tilecast does not use root, ADB deployment, simulated taps, or hidden APIs to bypass these prompts.
+
+Linux updates replace the running AppImage without a prompt, but only when the player runs as a managed AppImage. Development runs and extracted AppImages report an unsupported installation mode.
+
+## Linux hardware and session limits
+
+- Only an **x86_64 AppImage** is published and validated. ARM and Raspberry Pi-class hardware can be evaluated with a source build, but there is no published or broadly validated ARM release. Do not assume a Raspberry Pi model is supported until it has been tested with the intended desktop, GPU driver, video formats, and resolution.
+- Tilecast does not create or manage the Linux graphical session. The computer must already start X11, Wayland, a desktop environment, or a kiosk compositor before the player launches.
+- Live screen preview is best on X11. On Wayland it depends on the screen-capture portal and may fall back to window capture that misses hardware-overlay video and website frames.
+- Secure sandboxing for remote `web` declarative presentations is not yet implemented on Linux.
+- Tilecast does not provide HDMI-CEC or TV sleep/wake assistance on Linux.
 
 ## Standard Reliability is not a hard kiosk
 
