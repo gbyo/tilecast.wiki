@@ -1,25 +1,3 @@
-# Tilecast Documentation Has Moved
-
-Tilecast documentation is now maintained in our dedicated documentation site.
-
-**[[Open the Tilecast documentation →**
-
-The GitHub Wiki is no longer the authoritative source for Tilecast documentation and may contain outdated information.
-
-For current guides, configuration instructions, deployment documentation, troubleshooting, and developer resources, use the documentation site above.
-
----
-
-**Documentation:** https://gbyo.github.io/tilecast/
-**Source code:** https://github.com/gbyo/tilecast
-
-
-
-
-
-
-
-
 # Tilecast Wiki
 
 Tilecast is a self-hosted digital signage system. Tilecast Studio runs in a browser. Tilecast Player runs on each display device, either on an Android TV device (Fire TV, Google TV, Android TV) or on an Intel or AMD Linux computer.
